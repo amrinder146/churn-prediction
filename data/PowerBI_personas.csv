@@ -1,0 +1,5 @@
+persona,customers,avg_revenue,churn_rate,avg_tenure,avg_csat
+Disengaged At-Risk,3356,586.07,13.53,24.79,3.49
+Engaged Regulars,3263,629.33,7.45,26.15,3.5
+Mid-Tier At-Risk,1253,752.7,13.33,28.54,3.52
+VIP Loyalists,2128,2400.79,7.38,45.7,3.5
